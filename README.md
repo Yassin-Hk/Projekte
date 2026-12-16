@@ -16,4 +16,5 @@ Eine Sammlung kleiner Konsolenanwendungen in C, die ich im Rahmen meines Informa
 
 ## Kompilieren & Ausführen
 gcc -Wall spielbrett.c -o spielbrett
+
 ./spielbrett
