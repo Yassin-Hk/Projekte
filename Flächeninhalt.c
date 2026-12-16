@@ -17,3 +17,4 @@ int main(){
    printf("%d * %d = %d\nDas ist deine Fäche", hoehe, breite, fläche);
 
 }
+
