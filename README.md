@@ -5,7 +5,7 @@ Eine Sammlung kleiner Konsolenanwendungen in C, die ich im Rahmen meines Informa
 ## Enthaltene Programme
 
 * **`spielbrett.c`** – Konsolenbasierte Spielfeld-Steuerung mit Bewegung in vier Richtungen (`r`, `l`, `o`, `u`), Grenzprüfung (`bool`) und Koordinaten-Manipulation über Pointer.
-* **`brutto_netto_conv.c`** – Rechner zur Umrechnung zwischen Brutto- und Nettobeträgen.
+* **`bruttonettoconv.c`** – Rechner zur Umrechnung zwischen Brutto- und Nettobeträgen.
 * **`waehrungsrechner.c`** – Währungsrechner für verschiedene Umrechnungskurse auf der Konsole.
 * **`flaecheninhalt.c`** – Berechnung von Flächeninhalten geometrischer Formen.
 
